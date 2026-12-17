@@ -1,0 +1,63 @@
+locales: [en, fr]
+default: en
+
+strings:
+  hello:
+    en: "Hello"
+    fr: "Bonjour"
+
+  greeting:
+    en: "Welcome back, {name}!"
+    fr: "Bon retour, {name} !"
+
+  term:
+    allowNotTranslated: true
+    en: "Terms of use"
+
+  link:
+    allowNotTranslated: true
+    en: "https://"
+
+  promo:
+    en:
+      - "Save "
+      - "{percent}": { color: "{highlight}", size: 20sp, b: true }
+      - " today"
+    fr:
+      - "Économisez "
+      - "{percent}": { color: "{highlight}", size: 20sp, b: true }
+      - " aujourd'hui"
+
+  terms:
+    en:
+      - "I accept the "
+      - "terms": { link: "https://example.com/terms", u: true }
+      - " and the "
+      - "privacy policy": { onClick: "{onPrivacy}", b: true }
+    fr:
+      - "J'accepte les "
+      - "conditions": { link: "https://example.com/terms", u: true }
+      - " et la "
+      - "politique de confidentialité": { onClick: "{onPrivacy}", b: true }
+
+  banner:
+    en:
+      - b: true
+        para: { align: center }
+        children:
+          - "New: "
+          - "dark mode": { u: true }
+    fr:
+      - b: true
+        para: { align: center }
+        children:
+          - "Nouveau : "
+          - "mode sombre": { u: true }
+
+  items:
+    en:
+      one: "{count} item"
+      other: "{count} items"
+    fr:
+      one: "{count} article"
+      other: "{count} articles"
